@@ -1,0 +1,15 @@
+# Build artifacts
+.build/
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+
+# Signing / secrets
+*.p12
+*.pem
+
+# macOS
+.DS_Store
+
+# SwiftPM
+Package.resolved
